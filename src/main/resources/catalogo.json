@@ -1,0 +1,101 @@
+[
+  {
+    "id": "VG001",
+    "name": "Juego de aventuras - edición estándar",
+    "category": "Videojuegos",
+    "price": 49990,
+    "stock": 24,
+    "criticalStock": 5,
+    "image": "/images/juego.svg",
+    "offer": false,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "VG002",
+    "name": "Juego de carreras - edición estándar",
+    "category": "Videojuegos",
+    "price": 29990,
+    "stock": 12,
+    "criticalStock": 5,
+    "image": "/images/juego.svg",
+    "offer": true,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "CO001",
+    "name": "Consola de última generación",
+    "category": "Consolas",
+    "price": 549990,
+    "stock": 6,
+    "criticalStock": 3,
+    "image": "/images/consola.svg",
+    "offer": false,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "CO002",
+    "name": "Control inalámbrico",
+    "category": "Consolas",
+    "price": 64990,
+    "stock": 18,
+    "criticalStock": 5,
+    "image": "/images/control.svg",
+    "offer": true,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "PC001",
+    "name": "PC gamer Ryzen 5",
+    "category": "Computadores",
+    "price": 699990,
+    "stock": 4,
+    "criticalStock": 2,
+    "image": "/images/pc.svg",
+    "offer": false,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "PE001",
+    "name": "Teclado mecánico RGB",
+    "category": "Periféricos",
+    "price": 44990,
+    "stock": 22,
+    "criticalStock": 5,
+    "image": "/images/teclado.svg",
+    "offer": true,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "PE002",
+    "name": "Mouse gamer óptico",
+    "category": "Periféricos",
+    "price": 24990,
+    "stock": 30,
+    "criticalStock": 5,
+    "image": "/images/mouse.svg",
+    "offer": false,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "PE003",
+    "name": "Audífonos gamer",
+    "category": "Periféricos",
+    "price": 34990,
+    "stock": 16,
+    "criticalStock": 4,
+    "image": "/images/audifonos.svg",
+    "offer": false,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  },
+  {
+    "id": "AC001",
+    "name": "Mousepad XL",
+    "category": "Accesorios",
+    "price": 12990,
+    "stock": 40,
+    "criticalStock": 5,
+    "image": "/images/mousepad.svg",
+    "offer": true,
+    "description": "Producto de demostración del catálogo Level Up Gamer."
+  }
+]
