@@ -35,6 +35,6 @@ Elige tres claves ficticias distintas de 10 caracteres. El anexo exige entre 4 y
 
 `mvn clean verify` compila y ejecuta las pruebas con H2 aislado. El perfil local también usa H2 y queda reservado para desarrollo. En MySQL usa siempre el perfil predeterminado. Origen permitido por defecto http://localhost:5173. Para HTTPS configura COOKIE_SECURE=true y FRONTEND_ORIGIN. No subas secretos ni datos reales.
 
-El arreglo de regiones y comunas deriva del Anexo 2 de DSY1104, Duoc UC. Organización por capas según los tutoriales de EA3. Desarrollo individual con asistencia de IA para revisión, implementación y pruebas.
+El arreglo de regiones y comunas deriva del Anexo 2 de DSY1104, Duoc UC. Organización por capas según los tutoriales de EA3.
 
 Si tu servidor es MySQL de Oracle, usa DB_URL=jdbc:mysql://localhost:3306/levelupgamer. El proyecto incluye ambos controladores JDBC. En XAMPP comprueba el motor mediante SELECT VERSION() antes de elegir la URL.
